@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@headlessui/react": "^2.2.10",
+    "@tailwindcss/vite": "^4.3.2",
+    "axios": "^1.18.1",
+    "framer-motion": "^12.42.2",
+    "multer": "^2.2.0",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^7.18.0",
+    "react-syntax-highlighter": "^16.1.1",
+    "sql-formatter": "^15.8.2",
+    "tailwindcss": "^4.3.2"
+  }
+}
